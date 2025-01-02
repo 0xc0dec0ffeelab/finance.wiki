@@ -3,8 +3,13 @@
 
 
 
-# Testing
-[Stripe](https://docs.stripe.com/testing)
+# Docs
+
+## 綠界
+[開發者文件](https://developers.ecpay.com.tw/)
+
+## Stripe
+[Testing](https://docs.stripe.com/testing)
 
 
 # References
