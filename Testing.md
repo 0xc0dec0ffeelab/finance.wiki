@@ -5,6 +5,11 @@
 
 ## Chaos
 1. Polly
+[Polly demo](https://github.com/martintmk/resilience-demo)
+2. [resilience-and-chaos-engineering](https://devblogs.microsoft.com/dotnet/resilience-and-chaos-engineering/)
+3. [building-resilient-cloud-services-with-dotnet-8](https://devblogs.microsoft.com/dotnet/building-resilient-cloud-services-with-dotnet-8/)
+
+
 
 ## Challenges
 
