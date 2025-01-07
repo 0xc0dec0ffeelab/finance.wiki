@@ -15,6 +15,15 @@
 - GitHub
 - LINE
 
+## Message Queue
+- Kafka/RabbitMQ
+
+## Observability
+- Serilog
+- OpenTelemetry (Distributed Tracing)
+- Grafana/Prometheus
+
+
 # References
 - [[學習筆記] 初探 Stripe：第三方金流串接](https://hackmd.io/@Heidi-Liu/stripe-payment)
 - [Stripe 串接](https://easonwang.gitbook.io/web_advance/jin-liu-chuan-jie/stripe-chuan-jie)
