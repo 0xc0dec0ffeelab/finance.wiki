@@ -1,20 +1,19 @@
 # Prerequisites
 - Postgresql
 
+## Payment
+- ECPay
+- LINEPay
 
-
-# Docs
-
-## 綠界
+## ECPay(綠界)
 [開發者文件](https://developers.ecpay.com.tw/) \
 [Node.js SDK](https://github.com/ECPay/ECPayAIO_Node.js/) \
 [.NET SDK (.net framework)](https://github.com/ECPay/ECPayAIO_Net) \
 [別人寫的.NET SDK (.net core 3.1)](https://github.com/Chitoyo/Commerce)
 
-
-## Stripe
-[Testing](https://docs.stripe.com/testing)
-
+## Third Party Login
+- GitHub
+- LINE
 
 # References
 - [[學習筆記] 初探 Stripe：第三方金流串接](https://hackmd.io/@Heidi-Liu/stripe-payment)
