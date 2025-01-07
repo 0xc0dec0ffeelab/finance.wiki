@@ -15,6 +15,12 @@
 - GitHub
 - LINE
 
+## SQL
+- Postgresql
+
+## NoSQL
+- Redis
+
 ## Message Queue
 - Kafka/RabbitMQ
 
