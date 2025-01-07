@@ -19,3 +19,4 @@
 # References
 - [[學習筆記] 初探 Stripe：第三方金流串接](https://hackmd.io/@Heidi-Liu/stripe-payment)
 - [Stripe 串接](https://easonwang.gitbook.io/web_advance/jin-liu-chuan-jie/stripe-chuan-jie)
+- [小型購物車專案 DLC 高併發：導入Redis、RabbitMQ、Docker](https://ithelp.ithome.com.tw/articles/10365237)
