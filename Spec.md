@@ -1,7 +1,6 @@
 ## Scenarios
 
 - ECPay
-- Stripe
 - ~~Google  In-app billing~~
 - Innovice reporting
 
