@@ -1,6 +1,7 @@
 ## Scenarios
 
 - ECPay
+- LINE Pay
 - ~~Google  In-app billing~~
 - Innovice reporting
 
