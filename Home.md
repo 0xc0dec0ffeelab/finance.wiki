@@ -3,7 +3,7 @@
 
 ## Payment
 - ECPay
-- LINEPay
+- LINE Pay
 
 ## ECPay(綠界)
 [開發者文件](https://developers.ecpay.com.tw/) \
