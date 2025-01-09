@@ -16,6 +16,8 @@
 [LinePayOnlineAPI-SDK @MickeyShiue](https://github.com/MickeyShiue/LinePayOnlineAPI-SDK)
 
 ## Third Party Login
+- Google
+  - [設定 OAuuth 新增測試使用者](https://developers.google.com/workspace/marketplace/configure-oauth-consent-screen?hl=zh-tw)
 - GitHub
 - LINE
 
