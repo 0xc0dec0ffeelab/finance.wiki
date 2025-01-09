@@ -12,8 +12,8 @@
 [別人寫的.NET SDK (.net core 3.1)](https://github.com/Chitoyo/Commerce)
 
 ## LINE
-[讓 C# 也可以很 Social - 在 .NET 6 用 C# 串接 LINE Services API 的取經之路](https://ithelp.ithome.com.tw/users/20151616/ironman/5866)
-
+[讓 C# 也可以很 Social - 在 .NET 6 用 C# 串接 LINE Services API 的取經之路](https://ithelp.ithome.com.tw/users/20151616/ironman/5866) \
+[LinePayOnlineAPI-SDK @MickeyShiue](https://github.com/MickeyShiue/LinePayOnlineAPI-SDK)
 
 ## Third Party Login
 - GitHub
