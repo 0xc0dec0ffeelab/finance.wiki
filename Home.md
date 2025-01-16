@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 - Postgresql
 
 ## Payment
@@ -37,4 +37,4 @@
 - Grafana/Prometheus
 
 
-# Reference
+## Reference
