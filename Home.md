@@ -38,4 +38,3 @@
 
 
 # Reference
-- [小型購物車專案 DLC 高併發：導入Redis、RabbitMQ、Docker](https://ithelp.ithome.com.tw/articles/10365237)
