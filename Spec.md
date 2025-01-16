@@ -2,7 +2,6 @@
 
 - ECPay
 - LINE Pay
-- Stripe
 - ~~Google  In-app billing~~
 - ~~Innovice reporting~~
 
