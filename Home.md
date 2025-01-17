@@ -34,7 +34,7 @@
 ## Observability
 - Serilog
 - OpenTelemetry (Distributed Tracing)
-- Grafana/Prometheus
+- Jaeger
 
 
 ## Reference
