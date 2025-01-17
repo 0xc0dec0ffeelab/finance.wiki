@@ -33,8 +33,10 @@
 
 ## Observability
 - Serilog
-- OpenTelemetry (Distributed Tracing)
-- Jaeger
+- OpenTelemetry (Collector)
+- Loki (Log)
+- Grafana (Graph)
+- Tempo (Trace)
 
 
 ## Reference
