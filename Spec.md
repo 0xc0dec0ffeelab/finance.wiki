@@ -48,6 +48,12 @@ Member 留地址、商品運送通知、追蹤shipping 在哪
 銷售圖表分析 : 了解目前訂單總數、銷售排名、已收&未收帳款
 優惠券: 新增、刪除、修改優惠券，並於一載入時檢查有無過期之優惠券
 Member可以將喜愛的商品加入/刪除我的最愛(下次再買清單) - option
+
+這是 YumBlazor 發現的問題
+- add cart flow when not login
+- customer should cancel orders before orders are completed/canceled by admin
+- remove blazor components
+- validate image url when it is required
 ```
 
 
