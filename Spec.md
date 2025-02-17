@@ -1,9 +1,61 @@
-## Scenarios
 
-- ECPay
-- LINE Pay
-- ~~Google  In-app billing~~
-- ~~Innovice reporting~~
+
+## 使用者故事
+
+角色:
+
+1. Guest (訪客)
+```
+搜尋商品 by name or category
+購物車 加入/移除/修改數量 商品
+```
+
+2. Member (消費者)
+```
+搜尋商品 by name or category
+購物車 加入/移除/修改數量 商品
+購買 (by credit card 或是 電匯)
+加入/移除/修改 評價商品
+從購物車成立訂單 (Checkout)
+將訂單結帳付款
+購買商品後,系統會發送email
+取消未付款訂單
+查詢過去的訂單記錄
+庫存商品數量異動通知
+帳號: 註冊、取消、忘記密碼、修改帳號/密碼、信箱驗證
+```
+
+
+3. Admin (店家)
+```
+搜尋商品 by name or category
+新增、刪除、修改商品資訊
+查看/修改/刪除訂單 (有異動會發通知Member)
+管理帳號
+設定商品通知
+帳號: 註冊、取消、忘記密碼、修改帳號/密碼、信箱驗證
+```
+4. System (平台管理者)
+```
+搜尋商品 by name or category
+管理平台
+```
+
+## todo: 
+```
+shipping 功能 
+Member 留地址、商品運送通知、追蹤shipping 在哪
+銷售圖表分析 : 了解目前訂單總數、銷售排名、已收&未收帳款
+優惠券: 新增、刪除、修改優惠券，並於一載入時檢查有無過期之優惠券
+Member可以將喜愛的商品加入/刪除我的最愛(下次再買清單) - option
+```
+
+
+## 權限設計
+
+
+
+## API
 
 
 
