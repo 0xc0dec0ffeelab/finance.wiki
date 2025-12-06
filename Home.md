@@ -1,5 +1,6 @@
 ## Prerequisites
 - Postgresql
+- 閱讀並實作[.NET 微服務：容器化 .NET 應用程式的架構](https://learn.microsoft.com/zh-tw/dotnet/architecture/microservices/)
 
 ## Payment
 - ECPay
